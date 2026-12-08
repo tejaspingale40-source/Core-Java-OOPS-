@@ -51,30 +51,6 @@ My goal is to strengthen my Java programming skills and build a strong foundatio
 - **JDK:** Java Development Kit
 - **Version Control:** Git & GitHub
 
-## 📂 Repository Structure
-
-```text
-core-java-and-oops/
-│
-├── Java_Basics/
-├── Conditional_Statements/
-├── Loops/
-├── Arrays/
-├── Strings/
-├── Methods/
-├── OOP_Concepts/
-│   ├── Classes_Objects/
-│   ├── Inheritance/
-│   ├── Polymorphism/
-│   ├── Encapsulation/
-│   └── Abstraction/
-│
-├── Exception_Handling/
-├── Collections/
-└── README.md
-```
-
-*The folder structure will grow as I add more programs.*
 
 ## 🎯 Learning Objectives
 
