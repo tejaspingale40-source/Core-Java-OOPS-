@@ -36,13 +36,10 @@ My goal is to strengthen my Java programming skills and build a strong foundatio
 - Exception Handling
 
 ### 4. Advanced Core Java
-- Collections Framework
-- ArrayList, LinkedList
-- HashSet and HashMap
-- Generics
+
 - File Handling
 - Multithreading
-- Java 8 Features
+
 
 ## 🛠️ Technologies Used
 
